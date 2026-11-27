@@ -1,0 +1,19 @@
+{
+    "mcpServers": {
+        "project-docs": {
+            "type": "http",
+            "url": "https://mcp-example.com/mcp",
+            "header": {
+                "AuthoriZation": "Bearer ${DOCS_API_TOKEN}"
+            }
+        },
+        "local-tools": {
+            "type": "stdio",
+            "command": "npx",
+            "args": ["-y", "your-mcp-server-package"],
+            "env": {
+                "SERVICE_API_KEY": "${SERVICE_API_KEY}"
+            }
+        }
+    }
+}
